@@ -9,6 +9,10 @@ namespace estun_hardware
 namespace
 {
 
+// The ERI SDK 1.0.0.17 callback reports joint angles in radians / 10000.
+// Verified against the ER4-550-MI pendant: A5 at 54.29 degrees reports 9.475357602e-5.
+constexpr double kEriJointStatusScale = 10000.0;
+
 double normalize_rad(double value)
 {
   while (value > M_PI) {
@@ -49,7 +53,8 @@ void EstunStatusCache::update_from_robot_status(
 {
   last_recv_timestamp_ms_.store(recv_timestamp_ms, std::memory_order_relaxed);
   for (size_t i = 0; i < latest_joint_values_.size(); ++i) {
-    latest_joint_values_[i].store(status.jointValue[i], std::memory_order_relaxed);
+    latest_joint_values_[i].store(
+      status.jointValue[i] * kEriJointStatusScale, std::memory_order_relaxed);
   }
 
   // SDK 回调是 [x,y,z,roll,pitch,yaw]，这里统一映射为 [x,y,z,yaw,pitch,roll]。
