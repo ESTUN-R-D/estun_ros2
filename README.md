@@ -132,3 +132,7 @@ In particular:
    - [estun_libs README](./estun_libs/README.md)
    - [Redistribution Guide](./estun_libs/REDISTRIBUTION.md)
    - [Third-Party Notices](./estun_libs/THIRD_PARTY_NOTICES.md)
+
+## Contributing
+
+We welcome bug reports and feature requests via GitHub issues. However, we are unable to accept external pull requests at this time — see [CONTRIBUTING.md](./CONTRIBUTING.md).

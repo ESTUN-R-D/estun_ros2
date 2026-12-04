@@ -132,3 +132,7 @@ ros2 launch estun_moveit_config demo.launch.py \
    - [estun_libs 说明](./estun_libs/README.zh-CN.md)
    - [再分发说明](./estun_libs/REDISTRIBUTION.md)
    - [第三方说明](./estun_libs/THIRD_PARTY_NOTICES.md)
+
+## 贡献
+
+欢迎通过 GitHub issue 反馈问题或提出功能建议。目前暂不接受外部 pull request，详见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
