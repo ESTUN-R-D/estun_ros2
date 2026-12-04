@@ -1,12 +1,11 @@
 # Contributing
 
-Thank you for your interest in contributing.
-While we welcome bug reports and feature requests via GitHub issues,
-we are unable to accept external pull requests at this time.
+Please use GitHub issues to report bugs or request features.
+We are not accepting external pull requests at this time.
 
-Any contribution that you make to this repository will
-be under the Apache 2 License, as dictated by that
-[license](http://www.apache.org/licenses/LICENSE-2.0.html):
+Contributions intended for inclusion in the Apache-2.0-licensed parts
+of this repository will be under the Apache 2 License, as described by
+section 5 of that [license](http://www.apache.org/licenses/LICENSE-2.0.html):
 
 ~~~
 5. Submission of Contributions. Unless You explicitly state otherwise,
@@ -18,7 +17,6 @@ be under the Apache 2 License, as dictated by that
    with Licensor regarding such Contributions.
 ~~~
 
-Note: some packages in this repository are provided under different
-license terms (see `estun_libs/LICENSE` and
-`estun_libs/THIRD_PARTY_NOTICES.md`). Contributions to those packages
-are additionally subject to the terms stated there.
+Some packages and files in this repository have different license
+terms. For `estun_libs`, see `estun_libs/LICENSE` and
+`estun_libs/THIRD_PARTY_NOTICES.md` for the applicable terms.
